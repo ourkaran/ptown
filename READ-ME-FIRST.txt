@@ -1,0 +1,57 @@
+POCKET TOWN - install on an iPad (no App Store, no paid account)
+
+Pocket Town is a web app that runs entirely on the iPad. It has no ads, no
+accounts, no purchases, and it is blocked from making any internet connections
+(a Content-Security-Policy in index.html forbids it). The iPad only needs
+internet ONCE, while a grown-up installs it.
+
+Why it needs hosting once: iPadOS only lets a web app save itself for offline
+use if it is first opened from a secure (https) web address. After that first
+visit it runs from the iPad's own storage.
+
+ONE-TIME SETUP (about 10 minutes, free) - using GitHub Pages
+1. On a computer, create a free account at github.com.
+2. Click "New repository", name it pocket-town, choose Public, click Create.
+3. Click "uploading an existing file" and drag in ALL the files from this
+   folder (index.html, sw.js, manifest.webmanifest, the three icon-*.png
+   files and voices.js). Click "Commit changes".
+4. Go to Settings > Pages. Under "Branch" choose "main" and "/ (root)",
+   click Save. After a minute the page shows your address, like
+   https://YOUR-NAME.github.io/pocket-town/
+   (Any other static https host, such as Netlify or Cloudflare Pages, works too.)
+
+ON THE IPAD (grown-up)
+5. Open that address in Safari.
+6. Tap the Share button, then "Add to Home Screen", then "Add".
+7. Open Pocket Town from the Home Screen once while online and wait about
+   5 seconds. It now saves itself on the iPad.
+8. Test it: turn on Airplane Mode and open Pocket Town again. It should work.
+
+KEEPING YOUR CHILD OFFLINE AND INSIDE THE GAME (optional but recommended)
+- Airplane Mode can stay on while they play; the game does not need Wi-Fi.
+- Guided Access locks the iPad to one app: Settings > Accessibility >
+  Guided Access > On. Open Pocket Town, triple-click the top (or Home)
+  button, tap Start. Triple-click again and enter your passcode to leave.
+- Screen Time > Content & Privacy Restrictions can also block Safari.
+
+GROWN-UPS MENU
+On the town map, press and HOLD the grey gear for 1.5 seconds. You can turn
+words, the talking voice and sound effects on or off, tidy the town, or
+start fresh.
+
+The orange button on the map (hold 2 seconds) tidies the whole town: every
+object goes back to its place. Characters you made are kept.
+
+RECORDING STORIES
+Use the iPad's own Screen Recording in Control Centre (long-press it to turn
+the microphone on). Videos go to the Photos app.
+
+UPDATES
+If you get a new version: on your GitHub repository page click Add file >
+Upload files, drag in the new files (they replace the old ones with the same
+names) and click Commit changes. Wait a minute, then open Pocket Town on the
+iPad while online, close it, and open it once more. Saved games are kept.
+
+VOICE
+The voice (Lily, a British voice) is recorded audio stored in voices.js, so
+it works offline. Names a child types themselves use the iPad's own voice.
